@@ -1,0 +1,29 @@
+<template>
+    <lightning-card title="Similar Cars" icon-name="custom:custom63">
+        <div class="slds-m-around_medium">
+          <template if:false={similarCars}>
+            <div class="slds-align_absolute-center">
+              <lightning-button label="Fetch Similar Cars" variant="destructive" onclick={fetchSimilarCars}></lightning-button>
+            </div>
+          </template>
+            <template if:true={similarCars}>
+                <div class="slds-m-top_medium">
+                    <template for:each={similarCars} for:item="car">
+                        <lightning-layout vertical-align="center" key={car.Id}>
+                            <lightning-layout-item>
+                                <img src={car.Picture_URL__c} alt="car picture" class="car"/>
+                            </lightning-layout-item>
+                            <lightning-layout-item flexibility="grow" class="slds-p-horizontal_small">
+                                <p><strong>{car.Name}</strong></p>
+                                <p>Price: ${car.MSRP__c}</p>
+                            </lightning-layout-item>
+                            <lightning-layout-item>
+                                <lightning-button label="View Details" variant="brand" onclick={handleViewDetailsClick} data-id={car.Id}></lightning-button>
+                            </lightning-layout-item>
+                        </lightning-layout>
+                    </template>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

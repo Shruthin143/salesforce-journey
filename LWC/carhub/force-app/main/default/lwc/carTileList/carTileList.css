@@ -1,0 +1,14 @@
+.content{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+c-car-tile{
+  min-width: 200px;
+  /* max-width: 300px; */
+  flex: 1;
+}
+
+.wrapper{
+  background: #e3e5e4;
+}

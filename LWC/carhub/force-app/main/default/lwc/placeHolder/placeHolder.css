@@ -1,0 +1,9 @@
+.placeholder-image{
+  height: 70px;
+  width: 70px;
+}
+
+:host>div{
+  text-align: center;
+  color: #c23335
+}
