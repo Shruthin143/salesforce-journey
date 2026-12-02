@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Workspace API Demo" icon-name="custom:custom63">
+        <div class="slds-text-color_success slds-p-around_medium">
+          <p>Are you in console app: {isConsoleNavigation}</p>
+        </div>
+    </lightning-card>
+    <lightning-card title="Open new workspace tab using record Id" icon-name="custom:custom63">
+        <div class="slds-text-color_success slds-p-around_medium">
+          <lightning-button label="Open New Tab" onclick={openTabRecordId}></lightning-button>
+        </div>
+    </lightning-card>
+    <lightning-card title="Open new subtab using record Id" icon-name="custom:custom63">
+        <div class="slds-text-color_success slds-p-around_medium">
+          <lightning-button label="Open Sub Tab" onclick={openSubtabRecordId}></lightning-button>
+        </div>
+    </lightning-card>
+</template>
